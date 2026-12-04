@@ -1,16 +1,58 @@
-# React + Vite
+<div align="center">
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# 📚 Library Management System — Frontend
 
-Currently, two official plugins are available:
+**A React dashboard for running a library: books, members, borrowing, reservations, fines and reports.**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![MUI](https://img.shields.io/badge/MUI-007FFF?style=flat-square&logo=mui&logoColor=white)
+![Axios](https://img.shields.io/badge/Axios-5A29E4?style=flat-square&logo=axios&logoColor=white)
 
-## React Compiler
+Backend: [library-management-backend](https://github.com/VALKAN00/library-management-backend)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+</div>
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ✨ Features
+
+### 👤 Members
+- Sign up / log in
+- Browse books and view book details
+- Borrow and reserve books
+- Track **my borrowings**, **my reservations** and borrowing **history**
+- View and pay **fines**
+- Personal dashboard
+
+### 🛠️ Admins
+- Admin dashboard with library statistics
+- Manage books (add, edit, remove)
+- Manage members and users
+- Approve and track borrowings and reservations
+- Reports
+
+## 🏗️ Tech stack
+
+React · Vite · React Router · MUI & MUI X Data Grid · Axios · Lucide icons
+
+## 🚀 Getting started
+
+```bash
+git clone https://github.com/VALKAN00/library-management-frontend.git
+cd library-management-frontend
+npm install
+npm run dev
+```
+
+Run the [backend](https://github.com/VALKAN00/library-management-backend) first so the API is available.
+
+## 📂 Structure
+
+```
+src
+├── api/          # One API module per feature (books, borrowings, fines, ...)
+├── components/   # Layout, navbar, book components
+├── context/      # Auth state
+└── pages/        # Member and admin screens
+```
